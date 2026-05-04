@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:5173/src/App.vue)",
+      "Bash(node -e ' *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const { products } = require\\('./src/data/products.js'\\); console.log\\('Total:', products.length\\); console.log\\('First:', products[0].name\\); console.log\\('Last:', products[products.length-1].name\\);\")",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s http://localhost:5173/src/main.js)",
+      "Bash(curl -s http://localhost:5173/src/stores/sales.js)",
+      "Bash(curl -s http://localhost:5173/src/pages/DatabasePage.vue)"
+    ]
+  }
+}
